@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button {
+  font: inherit;
+  border: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+body {
+  background: #f5f3ec;
+  color: #1d302e;
+  font-family: Arial, sans-serif;
+}
+.vote-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 22px 7vw;
+  background: #203d39;
+  color: white;
+}
+.vote-nav > a {
+  font-weight: 700;
+}
+.vote-nav nav,
+.choices {
+  display: flex;
+  gap: 24px;
+}
+.ballot {
+  width: min(750px, 90vw);
+  margin: clamp(32px, 8vh, 88px) auto;
+}
+.ballot .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #486660;
+  font-size: 0.85rem;
+}
+.ballot h1 {
+  font:
+    500 clamp(2.2rem, 5vw, 3.8rem)/1.08 Georgia,
+    serif;
+  margin: 18px 0 32px;
+}
+.counts {
+  display: flex;
+  margin: 30px 0;
+  border-block: 1px solid #9fafa7;
+}
+.counts div {
+  width: 50%;
+  padding: 18px;
+}
+.counts strong {
+  display: block;
+  font:
+    52px Georgia,
+    serif;
+}
+.vote-action {
+  display: inline-block;
+  background: #21584c;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.vote-action:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.choices {
+  margin: 20px 0;
+}
+.ballot p {
+  overflow-wrap: anywhere;
+}
+.recorded {
+  font-weight: 700;
+}
+.status {
+  color: #374e48;
+}
+.ballot > a:not(.vote-action) {
+  text-decoration: underline;
+}
+.account-switch {
+  display: block;
+  margin: 0 0 20px;
+  background: none;
+  color: #335b51;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
